@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@definition-composer/core": ["../../packages/authoring-core/src/index.ts"],
+      "@definition-composer/react": ["../../packages/authoring-react/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}
